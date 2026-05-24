@@ -1,0 +1,2 @@
+Welcome to the cursoIA wiki!
+Hola Hola
