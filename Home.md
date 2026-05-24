@@ -1,4 +1,1 @@
-Welcome to the cursoIA wiki!
-Hola Hola
-
-Hola 2
+En esta wiki nos comunicaremos dentro del curso.
