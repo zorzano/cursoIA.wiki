@@ -102,5 +102,24 @@ Usar gemini para:
 Ahora vamos a generar nosotros documentación. Lo haremos en https://mermaid.js.org/
 
 Darse de alta y generar un nuevo diseño usando la plantilla ClassDiagram. Modificarla para tener:
-- Una clase 
-- 
+- Una clase padre llamada GeneradorPasswords que tiene una unica funcion, string generaPassword(int len)
+- Una clase hija llamada GPPassphrases
+- Otra clase hija llamada GPSencillo
+Copiar el diseño generado en un fichero .md y copiarlo en el directorio test2.
+
+generaPassword genera una password. GPSencillo::generaPassword() lo hace según el código de la práctica 2. GPPassphrases devuelve una password formada por dos palabras tomadas al azar de una lista de 100, que se invente el propio gemini (len se ignora).
+
+De aquí salimos a gemini y vamos a trabajar para que genere un programa Python llamado generapassword:
+- que cumpla el diseño 
+- que se invoque desde la interfaz de comandos
+- que si se invoca con el formato: generapassword -p len utilice GPSencillo pasándole la longitud len
+- que si se invoca con el formato: generapassword -f genera la password con GPPassPhrases
+
+### Práctica 4
+Generar un script .bash que utilice gemini -p para revisar los ficheros de un directorio que se tome como parámetros y compruebe si tienen datos personales.
+
+### Práctica 5
+Export de OPEN_API_KEY (copiarla)
+
+Hacer un pequeño programa python que lea uno o mas ficheros de texto (que se le dan como parametro) con peticiones de usuarios de un servicio publico. Para cada uno de ellos tiene que pedir a gpt-5, usando su sdk python, que genere un json con los campos "nombre", "telefono", "email" y "DNI". Prever que hacer si faltan campos.
+   
