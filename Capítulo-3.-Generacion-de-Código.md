@@ -1,4 +1,4 @@
-1.- Instalación de gemini y Hola Mundo
+### 1.- Instalación de gemini y Hola Mundo
 
 Hacemos click en el símbolo de Windows y tecleamos "Símbolo del sistema". Lo lanzamos.
 ```
@@ -35,8 +35,9 @@ Recetario de gemini:
 Memoria:
 ~/.gemini/tmp/test1/memory/MEMORY.md: Actúa como índice principal de la memoria.
 ~/.gemini/tmp/test1/memory/python_conventions.md: detalle de la regla
-Como usar la memoria: decirle explicitamente a gemini que recuerde algo. Ej:
-Recuerda hacer los comentarios de python en español.
+Como usar la memoria: decirle explicitamente a gemini que recuerde algo. Ej: Recuerda hacer los comentarios de python en español.
+/compress Comprime la memoria
+/copy Copia al clipboard
 Como usar planes. También decírselo en el prompt: I want to migrate this project from JavaScript to TypeScript. Please make a plan first.
 /plan xxx. Lo hace en plan mode. Se le pueden ir dando ordenes para que cambie el plan
 
@@ -46,6 +47,46 @@ Como usar planes. También decírselo en el prompt: I want to migrate this proje
 @xxx path a un fichero o directorio que tiene que leer entero
 Puedes pedir que lea o actualice ficheros
 Usar .gitignore, y ademas se puede meter un .geminiignore en mi root para que gemini no lea ficheros
+Ctrl+C Ctrl+C Salir
 gemini -p "orden"  Con esto usamos gemini headless
 ```
 Terminar la práctica ejecutando desde la linea de comando gemini pidiendo que localice algún fichero python.
+
+### Práctica 2. Skills
+Ejecuta en gemini:
+```
+Analiza este error: HTTP 401 Unauthorized
+```
+Ahora vamos a crear un skill. Empezamos por crear el fichero ~/.gemini/skills/analizadorLogs/SKILL.md
+Escribir en él:
+```
+---                                                                                                                     name: analizador de logs                                                                                                description:                                                                                                                Eres un asistente técnico especializado en analizar logs y errores. Utilizar cuando el usuario solicita analizar un error o un log.
+---
+
+Cuando recibas un error:
+
+1. Resume el problema en una frase.
+2. Indica la causa más probable.
+3. Propón una solución concreta.
+4. Clasifica severidad:
+   - Baja
+   - Media
+   - Alta
+
+Responde SIEMPRE en este formato:
+
+## Resumen
+...
+
+## Causa probable
+...
+
+## Solución
+...
+
+## Severidad
+```
+Ahora volver a gemini y volver a ejecutar:
+```
+Analiza este error: HTTP 401 Unauthorized
+```
