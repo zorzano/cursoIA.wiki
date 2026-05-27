@@ -90,3 +90,17 @@ Ahora volver a gemini y volver a ejecutar:
 ```
 Analiza este error: HTTP 401 Unauthorized
 ```
+### Práctica 3. Análisis, mejora y documentación de código.
+Crear un nuevo directorio de trabajo, code test2, y dentro de él copiar el fichero que encontramos en:
+https://github.com/zorzano/cursoIA/blob/main/generacioncodigo/genpassword_original.py
+
+Usar gemini para:
+- Analizar el fichero
+- Reescribirlo optimizándolo, acordándonos de guardar una copia de seguridad.
+- Generar documentación
+
+Ahora vamos a generar nosotros documentación. Lo haremos en https://mermaid.js.org/
+
+Darse de alta y generar un nuevo diseño usando la plantilla ClassDiagram. Modificarla para tener:
+- Una clase 
+- 
