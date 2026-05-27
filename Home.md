@@ -18,7 +18,7 @@ Tengo la siguiente peticion de un usuario. Necesito extraer de ella nombre de pe
 cada item en una sola linea. No me des mas texto. Si alguno de los valores es erroneo o ausente dale el valor NULO. Esta es la peticion:
 
 ########## Codigo python ###################
-#### Loop over input items and add a new field called 'my_new_field' to the JSON of each one
+''# Loop over input items and add a new field called 'my_new_field' to the JSON of each one
 llmtext=_items[0]["json"]["output"][0]["content"][0]["text"]
 
 campos = {}
