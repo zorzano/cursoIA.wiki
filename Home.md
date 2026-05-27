@@ -4,7 +4,17 @@ conjunto_x=data[:, [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14]]
 
 https://transformer-circuits.pub/2025/attribution-graphs/biology.html?slug=michael-jordan-ha#dives-tracing
 
-https://api.dictionaryapi.dev/api/v2/entries/en
+https://api.dictionaryapi.dev/api/v2/entries/en/
+
+Me han hecho la siguiente pregunta:
+ {{ $('On form submission').item.json['Hazme una pregunta'] }}
+---------
+Tu me pediste que buscaramos en un diccionario esta palabra:
+{{ $('Message a model').item.json.output[0].content[0].text }}
+-------------
+La definicion de esa palabra en ingles es:{{ $json.meanings[0].definitions[0].definition }}
+------------
+Generame una respuesta a la pregunta inicial
 
 Ejercicio de clasificacion:
 
