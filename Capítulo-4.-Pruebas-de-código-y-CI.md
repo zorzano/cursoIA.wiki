@@ -18,6 +18,8 @@ Vamos a crear un script shell llamado integration_test.sh que ejecute las prueba
 En primer lugar creamos una cuenta en github o usamos la nuestra.
 Creación de tokens: en usuario, Settings, Developer Settings, Tokens (classic), Permisos en repo y workflow
 
+Creamos un proyecto vacío con el nombre que queramos, por ejemplo test5CodeAI
+
 ### Entrega de código (a mano)
 Desde el directorio en el que tenemos el nuevo desarrollo:
 ```
