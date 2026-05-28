@@ -1,10 +1,10 @@
 ### 1.- Instalación de gemini y Hola Mundo
 
-Hacemos click en el símbolo de Windows y tecleamos "Símbolo del sistema". Lo lanzamos.
+Hacemos click en el símbolo de Windows y tecleamos "Símbolo del sistema". Lo lanzamos como Administrador.
 ```
 wsl --install
 ```
-Reiniciamos el ordenador y volvemos a lanzar el símbolo del sistema. Volvemos a ejecutar:
+Reiniciamos el ordenador y volvemos a lanzar el símbolo del sistema como Administrador. Volvemos a ejecutar:
 ```
 wsl --install
 ```
