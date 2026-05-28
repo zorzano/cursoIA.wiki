@@ -60,7 +60,10 @@ Analiza este error: HTTP 401 Unauthorized
 Ahora vamos a crear un skill. Empezamos por crear el fichero ~/.gemini/skills/analizadorLogs/SKILL.md
 Escribir en él:
 ```
----                                                                                                                     name: analizador de logs                                                                                                description:                                                                                                                Eres un asistente técnico especializado en analizar logs y errores. Utilizar cuando el usuario solicita analizar un error o un log.
+---                                                                
+name: analizador de logs
+description:
+   Eres un asistente técnico especializado en analizar logs y errores. Utilizar cuando el usuario solicita analizar un error o un log.
 ---
 
 Cuando recibas un error:
@@ -99,7 +102,18 @@ Usar gemini para:
 - Reescribirlo optimizándolo, acordándonos de guardar una copia de seguridad.
 - Generar documentación
 
-Ahora vamos a generar nosotros documentación. Lo haremos en https://mermaid.js.org/
+Ahora vamos a generar nosotros documentación. Lo haremos en https://mermaid.js.org/ 
+También podemos copiar directamente este esquema:
+```
+classDiagram
+    GeneradorPasswords <|-- GPSencillo
+    GeneradorPasswords <|-- GPassPhrases
+    GeneradorPasswords: +generaPassword(int len)
+    class GPSencillo{
+          }
+    class GPassPhrases{
+    }
+```
 
 Darse de alta y generar un nuevo diseño usando la plantilla ClassDiagram. Modificarla para tener:
 - Una clase padre llamada GeneradorPasswords que tiene una unica funcion, string generaPassword(int len)
