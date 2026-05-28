@@ -37,7 +37,6 @@ git remote add origin https://github.com/zorzano/test5CodeAI.git
 git branch -M main 
 
 En usuario, Settings, Developer Settings, Tokens (classic), Permisos en repo y workflow
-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
 
 git add . (o el fichero que sea)
 
